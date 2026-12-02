@@ -5,12 +5,11 @@
       "name": "WTI Crude Oil",
       "category": "energy",
       "symbol": "CL",
-      "price": 86.33,
+      "price": 87.48,
       "currency": "$",
-      "changePct1D": 4.77,
-      "changeAbs1D": 3.93,
+      "changePct1D": 1.24,
+      "changeAbs1D": 1.07,
       "sparkline": [
-        102.78,
         102.0,
         104.12,
         96.46,
@@ -33,9 +32,10 @@
         83.68,
         83.08,
         82.4,
-        86.33
+        86.41,
+        87.48
       ],
-      "updatedAt": "2026-12-01 21:59 UTC",
+      "updatedAt": "2026-12-02 21:27 UTC",
       "source": "Yahoo Finance / NYMEX"
     },
     {
@@ -43,12 +43,11 @@
       "name": "Brent Crude Oil",
       "category": "energy",
       "symbol": "BZ",
-      "price": 92.0,
+      "price": 92.98,
       "currency": "$",
-      "changePct1D": -3.83,
-      "changeAbs1D": -3.66,
+      "changePct1D": -1.91,
+      "changeAbs1D": -1.81,
       "sparkline": [
-        115.32,
         114.88,
         117.64,
         104.77,
@@ -71,9 +70,10 @@
         94.61,
         95.44,
         95.66,
-        92.0
+        94.79,
+        92.98
       ],
-      "updatedAt": "2026-12-01 21:59 UTC",
+      "updatedAt": "2026-12-02 21:26 UTC",
       "source": "Yahoo Finance / ICE"
     },
     {
@@ -81,12 +81,11 @@
       "name": "Natural Gas",
       "category": "energy",
       "symbol": "NG",
-      "price": 3.511,
+      "price": 3.521,
       "currency": "$",
-      "changePct1D": 3.78,
-      "changeAbs1D": 0.128,
+      "changePct1D": 1.03,
+      "changeAbs1D": 0.036,
       "sparkline": [
-        2.817,
         2.952,
         2.898,
         2.856,
@@ -109,9 +108,10 @@
         3.269,
         3.491,
         3.383,
-        3.511
+        3.485,
+        3.521
       ],
-      "updatedAt": "2026-12-01 21:59 UTC",
+      "updatedAt": "2026-12-02 21:27 UTC",
       "source": "Yahoo Finance / NYMEX"
     },
     {
@@ -119,12 +119,11 @@
       "name": "Gasoline",
       "category": "energy",
       "symbol": "RB",
-      "price": 2.5419,
+      "price": 2.578,
       "currency": "$",
-      "changePct1D": 4.42,
-      "changeAbs1D": 0.1077,
+      "changePct1D": 1.74,
+      "changeAbs1D": 0.0442,
       "sparkline": [
-        3.1734,
         3.185,
         3.312,
         2.9001,
@@ -147,9 +146,10 @@
         2.4423,
         2.4439,
         2.4342,
-        2.5419
+        2.5338,
+        2.578
       ],
-      "updatedAt": "2026-12-01 21:59 UTC",
+      "updatedAt": "2026-12-02 21:24 UTC",
       "source": "Yahoo Finance / NYMEX"
     },
     {
@@ -157,12 +157,11 @@
       "name": "Heating Oil",
       "category": "energy",
       "symbol": "HO",
-      "price": 3.7507,
+      "price": 3.7553,
       "currency": "$",
-      "changePct1D": 2.88,
-      "changeAbs1D": 0.1049,
+      "changePct1D": -0.01,
+      "changeAbs1D": -0.0004,
       "sparkline": [
-        4.8152,
         4.736,
         4.7905,
         4.4216,
@@ -185,9 +184,10 @@
         3.7025,
         3.7145,
         3.6458,
-        3.7507
+        3.7557,
+        3.7553
       ],
-      "updatedAt": "2026-12-01 21:59 UTC",
+      "updatedAt": "2026-12-02 21:27 UTC",
       "source": "Yahoo Finance / NYMEX"
     }
   ],
@@ -197,12 +197,11 @@
       "name": "Gold",
       "category": "commodities",
       "symbol": "GC",
-      "price": 3632.0,
+      "price": 3685.8,
       "currency": "$",
-      "changePct1D": -0.92,
-      "changeAbs1D": -33.8,
+      "changePct1D": 1.6,
+      "changeAbs1D": 58.1,
       "sparkline": [
-        4051.6001,
         4031.3999,
         3898.8999,
         3969.6001,
@@ -225,9 +224,10 @@
         3535.8,
         3639.6001,
         3665.8,
-        3632.0
+        3627.7,
+        3685.8
       ],
-      "updatedAt": "2026-12-01 21:59 UTC",
+      "updatedAt": "2026-12-02 21:27 UTC",
       "source": "Yahoo Finance / COMEX"
     },
     {
@@ -235,12 +235,11 @@
       "name": "Silver",
       "category": "commodities",
       "symbol": "SI",
-      "price": 43.38,
+      "price": 44.75,
       "currency": "$",
-      "changePct1D": 1.08,
-      "changeAbs1D": 0.462,
+      "changePct1D": 4.56,
+      "changeAbs1D": 1.952,
       "sparkline": [
-        53.457,
         52.191,
         49.097,
         50.72,
@@ -263,9 +262,10 @@
         40.052,
         43.167,
         42.918,
-        43.38
+        42.798,
+        44.75
       ],
-      "updatedAt": "2026-12-01 21:59 UTC",
+      "updatedAt": "2026-12-02 21:27 UTC",
       "source": "Yahoo Finance / COMEX"
     },
     {
@@ -273,12 +273,11 @@
       "name": "Copper",
       "category": "commodities",
       "symbol": "HG",
-      "price": 5.5935,
+      "price": 5.66,
       "currency": "$",
-      "changePct1D": 2.41,
-      "changeAbs1D": 0.1315,
+      "changePct1D": 2.83,
+      "changeAbs1D": 0.156,
       "sparkline": [
-        6.6415,
         6.581,
         6.4585,
         6.5435,
@@ -301,9 +300,10 @@
         5.3325,
         5.517,
         5.462,
-        5.5935
+        5.504,
+        5.6595
       ],
-      "updatedAt": "2026-12-01 21:59 UTC",
+      "updatedAt": "2026-12-02 21:27 UTC",
       "source": "Yahoo Finance / COMEX"
     },
     {
@@ -311,12 +311,11 @@
       "name": "Platinum",
       "category": "commodities",
       "symbol": "PL",
-      "price": 1290.7,
+      "price": 1318.9,
       "currency": "$",
-      "changePct1D": -0.72,
-      "changeAbs1D": -9.4,
+      "changePct1D": 1.86,
+      "changeAbs1D": 24.1,
       "sparkline": [
-        1547.9,
         1494.8,
         1438.0,
         1459.0,
@@ -339,9 +338,10 @@
         1241.4,
         1313.9,
         1300.1,
-        1290.7
+        1294.8,
+        1318.9
       ],
-      "updatedAt": "2026-12-01 21:59 UTC",
+      "updatedAt": "2026-12-02 21:26 UTC",
       "source": "Yahoo Finance / NYMEX"
     },
     {
@@ -349,12 +349,11 @@
       "name": "Palladium",
       "category": "commodities",
       "symbol": "PA",
-      "price": 890.5,
+      "price": 967.5,
       "currency": "$",
-      "changePct1D": 1.68,
-      "changeAbs1D": 14.7,
+      "changePct1D": 9.59,
+      "changeAbs1D": 84.7,
       "sparkline": [
-        1009.4,
         1000.6,
         984.6,
         965.1,
@@ -377,9 +376,10 @@
         831.1,
         878.8,
         875.8,
-        890.5
+        882.8,
+        967.5
       ],
-      "updatedAt": "2026-12-01 21:59 UTC",
+      "updatedAt": "2026-12-02 21:27 UTC",
       "source": "Yahoo Finance / NYMEX"
     }
   ],
@@ -389,12 +389,11 @@
       "name": "Corn",
       "category": "agriculture",
       "symbol": "ZC",
-      "price": 460.5,
+      "price": 465.5,
       "currency": "$",
-      "changePct1D": 4.54,
-      "changeAbs1D": 20.0,
+      "changePct1D": 4.37,
+      "changeAbs1D": 19.5,
       "sparkline": [
-        451.75,
         451.25,
         447.75,
         448.25,
@@ -417,9 +416,10 @@
         439.75,
         446.75,
         440.5,
-        460.5
+        446.0,
+        465.5
       ],
-      "updatedAt": "2026-12-01 19:19 UTC",
+      "updatedAt": "2026-12-02 19:19 UTC",
       "source": "Yahoo Finance / CBOT"
     },
     {
@@ -427,12 +427,11 @@
       "name": "Wheat",
       "category": "agriculture",
       "symbol": "ZW",
-      "price": 591.25,
+      "price": 594.75,
       "currency": "$",
-      "changePct1D": 5.49,
-      "changeAbs1D": 30.75,
+      "changePct1D": 5.36,
+      "changeAbs1D": 30.25,
       "sparkline": [
-        599.0,
         603.75,
         603.5,
         606.5,
@@ -455,9 +454,10 @@
         565.5,
         566.5,
         560.5,
-        591.25
+        564.5,
+        594.75
       ],
-      "updatedAt": "2026-12-01 19:19 UTC",
+      "updatedAt": "2026-12-02 19:19 UTC",
       "source": "Yahoo Finance / CBOT"
     },
     {
@@ -465,12 +465,11 @@
       "name": "Soybeans",
       "category": "agriculture",
       "symbol": "ZS",
-      "price": 1273.25,
+      "price": 1274.0,
       "currency": "$",
-      "changePct1D": 0.97,
-      "changeAbs1D": 12.25,
+      "changePct1D": 0.24,
+      "changeAbs1D": 3.0,
       "sparkline": [
-        1224.5,
         1219.75,
         1222.25,
         1204.75,
@@ -493,9 +492,10 @@
         1244.0,
         1266.25,
         1261.0,
-        1273.25
+        1271.0,
+        1274.0
       ],
-      "updatedAt": "2026-12-01 19:19 UTC",
+      "updatedAt": "2026-12-02 19:19 UTC",
       "source": "Yahoo Finance / CBOT"
     },
     {
@@ -503,12 +503,11 @@
       "name": "Cotton",
       "category": "agriculture",
       "symbol": "CT",
-      "price": 88.3,
+      "price": 88.33,
       "currency": "$",
-      "changePct1D": 7.74,
-      "changeAbs1D": 6.34,
+      "changePct1D": 2.2,
+      "changeAbs1D": 1.9,
       "sparkline": [
-        78.15,
         78.5,
         77.83,
         77.66,
@@ -531,9 +530,10 @@
         79.65,
         81.07,
         81.96,
-        88.3
+        86.43,
+        88.33
       ],
-      "updatedAt": "2026-12-01 16:30 UTC",
+      "updatedAt": "2026-12-02 16:30 UTC",
       "source": "Yahoo Finance / ICE"
     },
     {
@@ -541,12 +541,11 @@
       "name": "Sugar",
       "category": "agriculture",
       "symbol": "SB",
-      "price": 18.27,
+      "price": 18.13,
       "currency": "$",
-      "changePct1D": -2.19,
-      "changeAbs1D": -0.41,
+      "changePct1D": -0.93,
+      "changeAbs1D": -0.17,
       "sparkline": [
-        19.34,
         19.47,
         19.36,
         19.06,
@@ -569,9 +568,10 @@
         18.34,
         18.77,
         18.68,
-        18.27
+        18.3,
+        18.13
       ],
-      "updatedAt": "2026-12-01 17:59 UTC",
+      "updatedAt": "2026-12-02 17:59 UTC",
       "source": "Yahoo Finance / ICE"
     },
     {
@@ -579,12 +579,11 @@
       "name": "Feeder Cattle",
       "category": "agriculture",
       "symbol": "GF",
-      "price": 334.325,
+      "price": 325.4,
       "currency": "$",
-      "changePct1D": 1.91,
-      "changeAbs1D": 6.25,
+      "changePct1D": -2.55,
+      "changeAbs1D": -8.5,
       "sparkline": [
-        351.425,
         351.1,
         337.775,
         338.425,
@@ -607,9 +606,10 @@
         327.525,
         331.2,
         328.075,
-        334.325
+        333.9,
+        325.4
       ],
-      "updatedAt": "2026-12-01 19:04 UTC",
+      "updatedAt": "2026-12-02 19:04 UTC",
       "source": "Yahoo Finance / CME"
     },
     {
@@ -617,12 +617,11 @@
       "name": "Live Cattle",
       "category": "agriculture",
       "symbol": "LE",
-      "price": 228.55,
+      "price": 223.275,
       "currency": "$",
-      "changePct1D": 2.26,
-      "changeAbs1D": 5.05,
+      "changePct1D": -0.63,
+      "changeAbs1D": -1.425,
       "sparkline": [
-        227.375,
         227.275,
         224.0,
         219.7,
@@ -645,9 +644,10 @@
         223.325,
         224.35,
         223.5,
-        228.55
+        224.7,
+        223.275
       ],
-      "updatedAt": "2026-12-01 19:04 UTC",
+      "updatedAt": "2026-12-02 19:04 UTC",
       "source": "Yahoo Finance / CME"
     }
   ]
