@@ -3,420 +3,420 @@
     {
       "name": "Cotton",
       "group": "agriculture",
-      "value": 3.56
+      "value": 4.3
+    },
+    {
+      "name": "WTI Crude Oil",
+      "group": "energy",
+      "value": 1.78
     },
     {
       "name": "Soybeans",
       "group": "agriculture",
-      "value": 2.87
-    },
-    {
-      "name": "Corn",
-      "group": "agriculture",
-      "value": 1.59
+      "value": 1.41
     },
     {
       "name": "Live Cattle",
       "group": "agriculture",
-      "value": 0.78
+      "value": 1.08
     },
     {
-      "name": "Wheat",
+      "name": "Corn",
       "group": "agriculture",
-      "value": 0.77
-    },
-    {
-      "name": "Brent Crude Oil",
-      "group": "energy",
-      "value": -4.99
-    },
-    {
-      "name": "Silver",
-      "group": "commodities",
-      "value": -6.34
+      "value": 0.4
     },
     {
       "name": "Heating Oil",
       "group": "energy",
-      "value": -6.64
+      "value": -4.17
+    },
+    {
+      "name": "Gold",
+      "group": "commodities",
+      "value": -4.2
+    },
+    {
+      "name": "Silver",
+      "group": "commodities",
+      "value": -6.44
     }
   ],
   "1M": [
     {
       "name": "Cotton",
       "group": "agriculture",
-      "value": 17.96
+      "value": 18.8
     },
     {
       "name": "Natural Gas",
       "group": "energy",
-      "value": 9.06
+      "value": 10.01
     },
     {
       "name": "Soybeans",
       "group": "agriculture",
-      "value": 6.89
+      "value": 5.38
     },
     {
-      "name": "Corn",
+      "name": "Sugar",
       "group": "agriculture",
-      "value": 1.65
+      "value": 2.04
     },
     {
-      "name": "Live Cattle",
-      "group": "agriculture",
-      "value": 0.5
-    },
-    {
-      "name": "Brent Crude Oil",
+      "name": "WTI Crude Oil",
       "group": "energy",
-      "value": -4.0
+      "value": 1.71
+    },
+    {
+      "name": "Feeder Cattle",
+      "group": "agriculture",
+      "value": -5.0
     },
     {
       "name": "Silver",
       "group": "commodities",
-      "value": -5.67
+      "value": -5.77
     },
     {
       "name": "Heating Oil",
       "group": "energy",
-      "value": -15.18
+      "value": -12.93
     }
   ],
   "QTD": [
     {
       "name": "Natural Gas",
       "group": "energy",
-      "value": 16.24
+      "value": 17.25
     },
     {
       "name": "Cotton",
       "group": "agriculture",
-      "value": 16.15
+      "value": 16.98
     },
     {
       "name": "Live Cattle",
       "group": "agriculture",
-      "value": -0.33
+      "value": -0.02
     },
     {
       "name": "Soybeans",
       "group": "agriculture",
-      "value": -0.52
+      "value": -1.93
     },
     {
       "name": "Feeder Cattle",
       "group": "agriculture",
-      "value": -4.22
+      "value": -5.03
     },
     {
       "name": "Gasoline",
       "group": "energy",
-      "value": -23.88
+      "value": -22.53
     },
     {
       "name": "Heating Oil",
       "group": "energy",
-      "value": -26.26
+      "value": -24.31
     },
     {
       "name": "Silver",
       "group": "commodities",
-      "value": -30.21
+      "value": -30.28
     }
   ],
   "3M": [
     {
       "name": "Natural Gas",
       "group": "energy",
-      "value": 20.2
+      "value": 21.25
     },
     {
       "name": "Cotton",
       "group": "agriculture",
-      "value": 12.42
-    },
-    {
-      "name": "Sugar",
-      "group": "agriculture",
-      "value": 0.46
+      "value": 13.23
     },
     {
       "name": "Live Cattle",
       "group": "agriculture",
-      "value": -0.03
+      "value": 1.27
+    },
+    {
+      "name": "Sugar",
+      "group": "agriculture",
+      "value": -0.45
     },
     {
       "name": "Soybeans",
       "group": "agriculture",
-      "value": -2.62
+      "value": -4.0
     },
     {
       "name": "Palladium",
       "group": "commodities",
-      "value": -29.96
+      "value": -29.46
     },
     {
       "name": "Heating Oil",
       "group": "energy",
-      "value": -32.18
+      "value": -30.39
     },
     {
       "name": "Silver",
       "group": "commodities",
-      "value": -36.59
+      "value": -36.66
     }
   ],
   "6M": [
     {
       "name": "Sugar",
       "group": "agriculture",
-      "value": 30.85
+      "value": 30.48
     },
     {
       "name": "Cotton",
       "group": "agriculture",
-      "value": 24.28
+      "value": 25.16
     },
     {
       "name": "Brent Crude Oil",
       "group": "energy",
-      "value": 19.75
-    },
-    {
-      "name": "Soybeans",
-      "group": "agriculture",
-      "value": 16.41
+      "value": 23.96
     },
     {
       "name": "WTI Crude Oil",
       "group": "energy",
-      "value": 15.7
+      "value": 20.32
+    },
+    {
+      "name": "Soybeans",
+      "group": "agriculture",
+      "value": 14.77
     },
     {
       "name": "Platinum",
       "group": "commodities",
-      "value": -17.12
+      "value": -16.26
     },
     {
       "name": "Palladium",
       "group": "commodities",
-      "value": -22.03
+      "value": -21.47
     },
     {
       "name": "Silver",
       "group": "commodities",
-      "value": -27.99
+      "value": -28.06
     }
   ],
   "YTD": [
     {
       "name": "Heating Oil",
       "group": "energy",
-      "value": 60.9
-    },
-    {
-      "name": "Brent Crude Oil",
-      "group": "energy",
-      "value": 45.47
+      "value": 65.16
     },
     {
       "name": "WTI Crude Oil",
       "group": "energy",
-      "value": 45.35
+      "value": 51.15
+    },
+    {
+      "name": "Brent Crude Oil",
+      "group": "energy",
+      "value": 50.59
     },
     {
       "name": "Gasoline",
       "group": "energy",
-      "value": 45.3
+      "value": 47.88
     },
     {
       "name": "Cotton",
       "group": "agriculture",
-      "value": 37.7
+      "value": 38.69
     },
     {
       "name": "Platinum",
       "group": "commodities",
-      "value": -41.82
+      "value": -41.22
     },
     {
       "name": "Silver",
       "group": "commodities",
-      "value": -44.05
+      "value": -44.11
     },
     {
       "name": "Palladium",
       "group": "commodities",
-      "value": -51.13
+      "value": -50.78
     }
   ],
   "1Y": [
     {
       "name": "Heating Oil",
       "group": "energy",
-      "value": 57.95
+      "value": 62.13
     },
     {
       "name": "Brent Crude Oil",
       "group": "energy",
-      "value": 46.02
-    },
-    {
-      "name": "Gasoline",
-      "group": "energy",
-      "value": 44.65
+      "value": 51.17
     },
     {
       "name": "WTI Crude Oil",
       "group": "energy",
-      "value": 43.63
+      "value": 49.36
+    },
+    {
+      "name": "Gasoline",
+      "group": "energy",
+      "value": 47.23
     },
     {
       "name": "Cotton",
       "group": "agriculture",
-      "value": 40.53
+      "value": 41.54
     },
     {
       "name": "Platinum",
       "group": "commodities",
-      "value": -34.93
+      "value": -34.25
     },
     {
       "name": "Silver",
       "group": "commodities",
-      "value": -37.46
+      "value": -37.53
     },
     {
       "name": "Palladium",
       "group": "commodities",
-      "value": -48.23
+      "value": -47.86
     }
   ],
   "3Y": [
     {
       "name": "Gold",
       "group": "commodities",
-      "value": 76.32
+      "value": 76.62
     },
     {
       "name": "Silver",
       "group": "commodities",
-      "value": 73.9
-    },
-    {
-      "name": "Feeder Cattle",
-      "group": "agriculture",
-      "value": 46.62
+      "value": 73.71
     },
     {
       "name": "Natural Gas",
       "group": "energy",
-      "value": 43.02
+      "value": 44.26
+    },
+    {
+      "name": "Feeder Cattle",
+      "group": "agriculture",
+      "value": 43.9
     },
     {
       "name": "Copper",
       "group": "commodities",
-      "value": 40.52
+      "value": 40.54
     },
     {
       "name": "Wheat",
       "group": "agriculture",
-      "value": -9.72
+      "value": -10.53
     },
     {
       "name": "Sugar",
       "group": "agriculture",
-      "value": -17.6
+      "value": -18.29
     },
     {
       "name": "Palladium",
       "group": "commodities",
-      "value": -24.23
+      "value": -23.69
     }
   ],
   "5Y": [
     {
       "name": "Gold",
       "group": "commodities",
-      "value": 100.47
+      "value": 100.81
     },
     {
       "name": "Feeder Cattle",
       "group": "agriculture",
-      "value": 96.79
+      "value": 96.51
     },
     {
       "name": "Silver",
       "group": "commodities",
-      "value": 86.17
+      "value": 85.97
     },
     {
       "name": "Live Cattle",
       "group": "agriculture",
-      "value": 61.49
+      "value": 64.11
     },
     {
       "name": "Heating Oil",
       "group": "energy",
-      "value": 50.98
+      "value": 54.98
     },
     {
       "name": "Corn",
       "group": "agriculture",
-      "value": -23.82
+      "value": -24.71
     },
     {
       "name": "Wheat",
       "group": "agriculture",
-      "value": -26.32
+      "value": -26.98
     },
     {
       "name": "Palladium",
       "group": "commodities",
-      "value": -41.56
+      "value": -41.14
     }
   ],
   "10Y": [
     {
       "name": "Gold",
       "group": "commodities",
-      "value": 220.54
+      "value": 221.08
     },
     {
       "name": "Silver",
       "group": "commodities",
-      "value": 164.34
+      "value": 164.05
     },
     {
       "name": "Feeder Cattle",
       "group": "agriculture",
-      "value": 147.0
+      "value": 144.92
     },
     {
       "name": "Copper",
       "group": "commodities",
-      "value": 119.46
+      "value": 119.5
     },
     {
       "name": "Heating Oil",
       "group": "energy",
-      "value": 101.81
+      "value": 107.15
     },
     {
-      "name": "Cotton",
+      "name": "Corn",
       "group": "agriculture",
-      "value": 27.62
+      "value": 27.0
     },
     {
       "name": "Natural Gas",
       "group": "energy",
-      "value": 0.73
+      "value": 1.61
     },
     {
       "name": "Sugar",
       "group": "agriculture",
-      "value": -3.3
+      "value": -3.58
     }
   ]
 }
