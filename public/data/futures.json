@@ -33,7 +33,7 @@
         79.89,
         78.93,
         76.36,
-        80.64
+        80.87
       ],
       "updatedAt": "2026-12-31 21:59 UTC",
       "source": "Yahoo Finance / NYMEX"
@@ -71,7 +71,7 @@
         90.15,
         89.37,
         87.03,
-        90.26
+        90.33
       ],
       "updatedAt": "2026-12-31 21:59 UTC",
       "source": "Yahoo Finance / ICE"
@@ -109,7 +109,7 @@
         2.987,
         3.08,
         2.748,
-        2.697
+        2.689
       ],
       "updatedAt": "2026-12-31 21:59 UTC",
       "source": "Yahoo Finance / NYMEX"
@@ -147,7 +147,7 @@
         2.4168,
         2.4194,
         2.3985,
-        2.5058
+        2.4996
       ],
       "updatedAt": "2026-12-31 21:59 UTC",
       "source": "Yahoo Finance / NYMEX"
@@ -185,7 +185,7 @@
         3.1516,
         3.0788,
         2.9876,
-        3.1444
+        3.1286
       ],
       "updatedAt": "2026-12-31 21:59 UTC",
       "source": "Yahoo Finance / NYMEX"
@@ -225,7 +225,7 @@
         3603.1001,
         3564.2,
         3533.6001,
-        3588.8999
+        3596.7
       ],
       "updatedAt": "2026-12-31 21:59 UTC",
       "source": "Yahoo Finance / COMEX"
@@ -263,7 +263,7 @@
         41.553,
         41.133,
         40.274,
-        42.54
+        42.442
       ],
       "updatedAt": "2026-12-31 21:59 UTC",
       "source": "Yahoo Finance / COMEX"
@@ -301,7 +301,7 @@
         5.395,
         5.378,
         5.4325,
-        6.026
+        5.9815
       ],
       "updatedAt": "2026-12-31 21:59 UTC",
       "source": "Yahoo Finance / COMEX"
@@ -339,7 +339,7 @@
         1367.5,
         1391.9,
         1379.2,
-        1450.9
+        1465.4
       ],
       "updatedAt": "2026-12-31 21:59 UTC",
       "source": "Yahoo Finance / NYMEX"
@@ -377,7 +377,7 @@
         910.5,
         913.0,
         885.3,
-        951.5
+        945.4
       ],
       "updatedAt": "2026-12-31 21:59 UTC",
       "source": "Yahoo Finance / NYMEX"
@@ -417,7 +417,7 @@
         437.5,
         445.75,
         444.0,
-        441.75
+        442.0
       ],
       "updatedAt": "2026-12-31 19:19 UTC",
       "source": "Yahoo Finance / CBOT"
@@ -493,7 +493,7 @@
         1256.75,
         1265.75,
         1266.25,
-        1268.75
+        1278.5
       ],
       "updatedAt": "2026-12-31 19:19 UTC",
       "source": "Yahoo Finance / CBOT"
@@ -503,12 +503,11 @@
       "name": "Cotton",
       "category": "agriculture",
       "symbol": "CT",
-      "price": 84.51,
+      "price": 84.32,
       "currency": "$",
-      "changePct1D": 1.78,
-      "changeAbs1D": 1.48,
+      "changePct1D": -0.22,
+      "changeAbs1D": -0.19,
       "sparkline": [
-        79.65,
         81.07,
         81.96,
         86.43,
@@ -531,9 +530,10 @@
         88.19,
         84.19,
         83.03,
-        84.51
+        84.51,
+        84.32
       ],
-      "updatedAt": "2026-12-31 23:39 UTC",
+      "updatedAt": "2027-01-01 07:00 UTC",
       "source": "Yahoo Finance / ICE"
     },
     {
@@ -607,7 +607,7 @@
         329.175,
         326.725,
         330.15,
-        326.45
+        331.15
       ],
       "updatedAt": "2026-12-31 19:04 UTC",
       "source": "Yahoo Finance / CME"
@@ -645,7 +645,7 @@
         222.975,
         222.6,
         222.5,
-        228.1
+        223.9
       ],
       "updatedAt": "2026-12-31 19:04 UTC",
       "source": "Yahoo Finance / CME"
